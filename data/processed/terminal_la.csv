@@ -2326,3 +2326,8 @@ date,market,size,origin,quality_type,low_price,high_price,mostly_low_price,mostl
 2026-12-01,Los Angeles,200,Mexico,BASE,50.0,50.0,,,50.0,MARKET STEADY,
 2026-12-01,Los Angeles,230,Mexico,BASE,43.0,,,,,MARKET STEADY,
 2026-12-01,Los Angeles,250,Mexico,BASE,45.0,,,,,MARKET STEADY,
+2026-12-02,Los Angeles,150,Mexico,BASE,47.0,,,,,MARKET STEADY,
+2026-12-02,Los Angeles,175,Mexico,Fine Appearance,54.0,56.0,,,56.0,MARKET STEADY,
+2026-12-02,Los Angeles,200,Mexico,BASE,50.0,50.0,,,50.0,MARKET STEADY,
+2026-12-02,Los Angeles,230,Mexico,BASE,43.0,,,,,MARKET STEADY,
+2026-12-02,Los Angeles,250,Mexico,BASE,45.0,,,,,MARKET STEADY,
