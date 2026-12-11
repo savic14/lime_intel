@@ -2206,3 +2206,13 @@ date,market,size,origin,quality_type,low_price,high_price,mostly_low_price,mostl
 2026-12-09,Atlanta,200,Mexico,BASE,38.0,42.0,,,42.0,MARKET ABOUT STEADY,
 2026-12-09,Atlanta,230,Mexico,Fine Appearance,45.0,45.0,,,45.0,MARKET ABOUT STEADY,
 2026-12-09,Atlanta,230,Mexico,BASE,39.0,,,,,MARKET ABOUT STEADY,
+2026-12-10,Atlanta,110,Mexico,Fine Appearance,55.0,57.0,,,57.0,MARKET STEADY,
+2026-12-10,Atlanta,110,Mexico,BASE,38.0,38.0,,,38.0,MARKET STEADY,
+2026-12-10,Atlanta,150,Mexico,Fine Appearance,55.5,55.5,,,55.5,MARKET STEADY,few low as 50.00
+2026-12-10,Atlanta,150,Mexico,BASE,38.0,42.0,,,42.0,MARKET STEADY,
+2026-12-10,Atlanta,175,Mexico,Fine Appearance,49.0,50.0,,,50.0,MARKET STEADY,
+2026-12-10,Atlanta,175,Mexico,BASE,38.0,42.0,,,42.0,MARKET STEADY,
+2026-12-10,Atlanta,200,Mexico,Fine Appearance,55.0,55.0,,,55.0,MARKET STEADY,
+2026-12-10,Atlanta,200,Mexico,BASE,38.0,42.0,,,42.0,MARKET STEADY,
+2026-12-10,Atlanta,230,Mexico,Fine Appearance,45.0,45.0,,,45.0,MARKET STEADY,
+2026-12-10,Atlanta,230,Mexico,BASE,39.0,,,,,MARKET STEADY,
