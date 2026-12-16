@@ -1497,3 +1497,6 @@ date,market,size,origin,quality_type,low_price,high_price,mostly_low_price,mostl
 2026-12-15,Miami,200,Colombia,BASE,37.0,38.0,,,38.0,MARKET ABOUT STEADY,occasional higher
 2026-12-15,Miami,230,Peru,BASE,37.0,38.0,,,38.0,MARKET ABOUT STEADY,occasional higher
 2026-12-15,Miami,250,Guatemala,BASE,36.0,38.0,,,38.0,MARKET ABOUT STEADY,occasional higher
+2026-12-16,Miami,175,Mexico,BASE,35.0,,,,,MARKET LOWER,occasional higher
+2026-12-16,Miami,200,Mexico,BASE,35.0,,,,,MARKET LOWER,occasional higher
+2026-12-16,Miami,230,Mexico,BASE,35.0,,,,,MARKET LOWER,occasional higher
