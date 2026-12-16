@@ -1541,18 +1541,18 @@ date,city,temp_max,temp_min,precip_mm,tipo
 2026-12-15,Los Angeles,23.6,9.7,0.0,forecast
 2026-12-15,Miami,25.9,19.7,89.8,forecast
 2026-12-15,New York,18.0,11.0,37.5,forecast
-2026-12-16,Atlanta,6.2,-0.3,0.0,forecast
-2026-12-16,Chicago,-1.1,-8.2,0.0,forecast
-2026-12-16,Houston,16.7,2.0,0.0,forecast
-2026-12-16,Los Angeles,26.1,10.9,0.0,forecast
-2026-12-16,Miami,19.7,13.6,3.3,forecast
-2026-12-16,New York,11.4,0.7,1.2,forecast
-2026-12-17,Atlanta,8.7,0.6,0.0,forecast
-2026-12-17,Chicago,1.5,-1.6,2.2,forecast
-2026-12-17,Houston,15.2,4.9,0.0,forecast
-2026-12-17,Los Angeles,25.1,11.4,0.0,forecast
-2026-12-17,Miami,22.6,19.7,19.2,forecast
-2026-12-17,New York,5.7,-0.0,0.0,forecast
+2026-12-16,Atlanta,6.3,-0.4,0.0,forecast
+2026-12-16,Chicago,-1.4,-8.5,0.0,forecast
+2026-12-16,Houston,16.8,2.3,0.0,forecast
+2026-12-16,Los Angeles,25.9,10.3,0.0,forecast
+2026-12-16,Miami,20.0,15.0,15.1,forecast
+2026-12-16,New York,11.5,0.4,1.1,forecast
+2026-12-17,Atlanta,5.7,0.1,0.0,forecast
+2026-12-17,Chicago,1.8,-3.9,0.4,forecast
+2026-12-17,Houston,13.3,4.6,0.0,forecast
+2026-12-17,Los Angeles,25.2,11.1,0.0,forecast
+2026-12-17,Miami,25.2,20.0,55.1,forecast
+2026-12-17,New York,5.1,0.0,0.0,forecast
 2026-12-18,Atlanta,11.0,2.6,0.0,forecast
 2026-12-18,Chicago,0.1,-1.8,0.0,forecast
 2026-12-18,Houston,14.7,11.0,0.6,forecast
