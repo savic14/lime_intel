@@ -1613,81 +1613,87 @@ date,city,temp_max,temp_min,precip_mm,tipo
 2026-12-27,Los Angeles,23.3,7.5,0.0,forecast
 2026-12-27,Miami,25.6,18.2,0.4,forecast
 2026-12-27,New York,8.3,0.7,0.0,forecast
-2026-12-28,Atlanta,7.3,0.6,0.0,forecast
-2026-12-28,Chicago,4.8,-0.4,0.0,forecast
-2026-12-28,Houston,14.6,4.4,0.0,forecast
-2026-12-28,Los Angeles,21.7,10.1,9.0,forecast
-2026-12-28,Miami,18.5,11.4,0.0,forecast
-2026-12-28,New York,10.6,5.7,49.7,forecast
-2026-12-29,Atlanta,8.6,1.0,0.0,forecast
-2026-12-29,Chicago,4.2,0.3,0.0,forecast
-2026-12-29,Houston,16.4,3.4,0.0,forecast
-2026-12-29,Los Angeles,16.5,9.6,15.1,forecast
-2026-12-29,Miami,21.3,9.7,0.0,forecast
-2026-12-29,New York,6.9,4.2,0.0,forecast
-2026-12-30,Atlanta,10.5,1.7,0.0,forecast
-2026-12-30,Chicago,5.2,0.2,0.0,forecast
-2026-12-30,Houston,18.4,9.5,0.0,forecast
-2026-12-30,Los Angeles,14.5,12.7,9.1,forecast
-2026-12-30,Miami,21.2,15.0,0.0,forecast
-2026-12-30,New York,4.8,1.2,2.0,forecast
-2026-12-31,Atlanta,12.0,3.1,0.0,forecast
-2026-12-31,Chicago,6.9,1.4,0.0,forecast
-2026-12-31,Houston,22.4,12.9,0.0,forecast
-2026-12-31,Los Angeles,17.7,14.4,35.7,forecast
-2026-12-31,Miami,22.2,18.1,0.0,forecast
-2026-12-31,New York,7.6,1.2,0.0,forecast
-2027-01-01,Atlanta,12.3,4.3,0.0,forecast
-2027-01-01,Chicago,9.1,4.3,0.0,forecast
-2027-01-01,Houston,20.6,16.6,0.0,forecast
-2027-01-01,Los Angeles,16.7,11.7,46.5,forecast
-2027-01-01,Miami,21.8,18.9,0.0,forecast
-2027-01-01,New York,7.5,3.1,0.0,forecast
-2027-01-02,Atlanta,15.8,5.4,0.0,forecast
-2027-01-02,Chicago,8.4,7.0,2.3,forecast
-2027-01-02,Houston,22.8,17.8,2.1,forecast
-2027-01-02,Los Angeles,15.1,9.8,0.0,forecast
-2027-01-02,Miami,22.8,19.9,0.0,forecast
-2027-01-02,New York,7.1,4.5,2.7,forecast
-2027-01-03,Atlanta,16.2,7.3,0.0,forecast
-2027-01-03,Chicago,8.0,4.9,5.7,forecast
-2027-01-03,Houston,22.2,16.0,6.9,forecast
-2027-01-03,Los Angeles,16.4,10.5,0.0,forecast
-2027-01-03,Miami,23.4,21.3,4.6,forecast
-2027-01-03,New York,6.0,3.9,2.1,forecast
-2027-01-04,Atlanta,11.4,8.9,43.5,forecast
-2027-01-04,Chicago,5.4,4.2,0.1,forecast
-2027-01-04,Houston,20.0,14.1,0.0,forecast
-2027-01-04,Los Angeles,13.3,11.1,2.7,forecast
-2027-01-04,Miami,24.9,21.9,2.8,forecast
-2027-01-04,New York,5.1,1.3,0.0,forecast
-2027-01-05,Atlanta,10.1,6.8,3.0,forecast
-2027-01-05,Chicago,5.7,3.9,11.6,forecast
-2027-01-05,Houston,19.9,12.7,0.0,forecast
-2027-01-05,Los Angeles,15.5,10.8,0.0,forecast
-2027-01-05,Miami,26.0,22.5,0.4,forecast
-2027-01-05,New York,3.8,0.4,0.0,forecast
-2027-01-06,Atlanta,10.7,6.8,0.0,forecast
-2027-01-06,Chicago,4.9,4.1,13.0,forecast
-2027-01-06,Houston,19.8,12.3,0.0,forecast
-2027-01-06,Los Angeles,18.0,11.2,0.0,forecast
-2027-01-06,Miami,25.4,21.8,0.0,forecast
-2027-01-06,New York,5.3,0.4,0.0,forecast
-2027-01-07,Atlanta,14.7,8.7,0.0,forecast
-2027-01-07,Chicago,6.8,4.8,1.0,forecast
-2027-01-07,Houston,17.9,14.0,0.3,forecast
-2027-01-07,Los Angeles,17.0,12.8,0.0,forecast
-2027-01-07,Miami,24.4,22.8,0.6,forecast
-2027-01-07,New York,7.4,1.6,0.0,forecast
-2027-01-08,Atlanta,13.5,7.1,0.0,forecast
-2027-01-08,Chicago,6.6,3.7,6.7,forecast
-2027-01-08,Houston,17.0,12.0,10.6,forecast
-2027-01-08,Los Angeles,16.6,11.4,0.0,forecast
-2027-01-08,Miami,23.4,19.7,14.4,forecast
-2027-01-08,New York,5.2,2.2,0.2,forecast
-2027-01-09,Atlanta,8.7,6.2,16.5,forecast
-2027-01-09,Chicago,4.0,2.8,1.4,forecast
-2027-01-09,Houston,13.2,9.6,8.9,forecast
-2027-01-09,Los Angeles,19.0,10.9,0.0,forecast
-2027-01-09,Miami,25.2,22.3,8.9,forecast
-2027-01-09,New York,6.4,4.1,1.3,forecast
+2026-12-28,Atlanta,7.8,1.6,0.0,forecast
+2026-12-28,Chicago,4.1,-0.7,0.0,forecast
+2026-12-28,Houston,15.1,4.2,0.0,forecast
+2026-12-28,Los Angeles,21.8,10.4,0.0,forecast
+2026-12-28,Miami,19.7,11.1,0.0,forecast
+2026-12-28,New York,7.4,4.7,35.5,forecast
+2026-12-29,Atlanta,5.2,-0.1,0.0,forecast
+2026-12-29,Chicago,3.8,-0.6,0.0,forecast
+2026-12-29,Houston,13.6,3.5,0.0,forecast
+2026-12-29,Los Angeles,15.4,10.1,2.1,forecast
+2026-12-29,Miami,17.8,9.8,0.0,forecast
+2026-12-29,New York,6.6,1.5,0.4,forecast
+2026-12-30,Atlanta,9.7,-0.4,0.0,forecast
+2026-12-30,Chicago,5.3,-1.0,0.0,forecast
+2026-12-30,Houston,18.1,4.5,0.0,forecast
+2026-12-30,Los Angeles,14.3,10.4,6.75,forecast
+2026-12-30,Miami,21.8,6.7,0.3,forecast
+2026-12-30,New York,5.6,1.2,0.8,forecast
+2026-12-31,Atlanta,11.5,2.2,0.0,forecast
+2026-12-31,Chicago,6.7,0.9,0.0,forecast
+2026-12-31,Houston,21.9,12.3,0.0,forecast
+2026-12-31,Los Angeles,18.2,14.3,31.9,forecast
+2026-12-31,Miami,21.4,20.5,1.3,forecast
+2026-12-31,New York,8.1,1.0,0.0,forecast
+2027-01-01,Atlanta,12.4,3.8,0.0,forecast
+2027-01-01,Chicago,7.1,2.4,0.0,forecast
+2027-01-01,Houston,22.1,17.2,1.0,forecast
+2027-01-01,Los Angeles,17.3,14.6,64.1,forecast
+2027-01-01,Miami,22.4,20.0,0.0,forecast
+2027-01-01,New York,6.7,2.5,0.0,forecast
+2027-01-02,Atlanta,12.4,6.3,0.0,forecast
+2027-01-02,Chicago,5.2,2.3,0.0,forecast
+2027-01-02,Houston,22.4,16.6,0.6,forecast
+2027-01-02,Los Angeles,15.9,12.5,23.8,forecast
+2027-01-02,Miami,22.2,19.9,0.2,forecast
+2027-01-02,New York,6.1,0.2,1.3,forecast
+2027-01-03,Atlanta,13.2,7.1,0.0,forecast
+2027-01-03,Chicago,5.8,2.5,0.0,forecast
+2027-01-03,Houston,24.4,18.2,6.7,forecast
+2027-01-03,Los Angeles,17.5,11.6,0.0,forecast
+2027-01-03,Miami,22.2,19.9,1.2,forecast
+2027-01-03,New York,4.3,-0.6,0.0,forecast
+2027-01-04,Atlanta,12.3,9.2,0.0,forecast
+2027-01-04,Chicago,6.6,3.5,0.3,forecast
+2027-01-04,Houston,22.8,16.8,0.8,forecast
+2027-01-04,Los Angeles,16.6,12.6,0.0,forecast
+2027-01-04,Miami,23.6,21.4,1.8,forecast
+2027-01-04,New York,4.7,-0.3,0.0,forecast
+2027-01-05,Atlanta,9.2,4.7,5.8,forecast
+2027-01-05,Chicago,6.4,2.9,0.5,forecast
+2027-01-05,Houston,23.0,14.8,0.0,forecast
+2027-01-05,Los Angeles,19.1,13.2,0.0,forecast
+2027-01-05,Miami,23.2,21.0,1.9,forecast
+2027-01-05,New York,7.5,0.9,0.0,forecast
+2027-01-06,Atlanta,6.8,5.1,5.7,forecast
+2027-01-06,Chicago,6.8,5.3,0.6,forecast
+2027-01-06,Houston,22.4,14.4,0.0,forecast
+2027-01-06,Los Angeles,20.0,13.9,0.0,forecast
+2027-01-06,Miami,23.7,20.7,0.5,forecast
+2027-01-06,New York,8.8,3.3,0.0,forecast
+2027-01-07,Atlanta,9.6,6.8,14.7,forecast
+2027-01-07,Chicago,7.5,6.2,0.1,forecast
+2027-01-07,Houston,21.4,16.3,0.0,forecast
+2027-01-07,Los Angeles,17.5,14.1,2.4,forecast
+2027-01-07,Miami,23.4,21.0,22.8,forecast
+2027-01-07,New York,6.0,4.7,1.2,forecast
+2027-01-08,Atlanta,10.9,9.6,39.2,forecast
+2027-01-08,Chicago,7.1,5.8,0.0,forecast
+2027-01-08,Houston,20.8,14.0,0.8,forecast
+2027-01-08,Los Angeles,16.7,12.3,19.5,forecast
+2027-01-08,Miami,26.3,20.5,8.8,forecast
+2027-01-08,New York,9.3,5.0,0.0,forecast
+2027-01-09,Atlanta,12.3,9.5,0.2,forecast
+2027-01-09,Chicago,6.5,5.1,0.0,forecast
+2027-01-09,Houston,24.8,15.5,1.6,forecast
+2027-01-09,Los Angeles,16.3,13.0,9.3,forecast
+2027-01-09,Miami,26.5,20.0,0.0,forecast
+2027-01-09,New York,7.0,3.6,0.0,forecast
+2027-01-10,Atlanta,16.3,8.2,1.2,forecast
+2027-01-10,Chicago,5.1,2.9,1.4,forecast
+2027-01-10,Houston,22.7,15.5,4.5,forecast
+2027-01-10,Los Angeles,18.2,12.8,0.0,forecast
+2027-01-10,Miami,24.5,20.4,0.0,forecast
+2027-01-10,New York,7.3,5.1,24.7,forecast

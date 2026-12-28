@@ -1940,3 +1940,10 @@ date,market,size,origin,quality_type,low_price,high_price,mostly_low_price,mostl
 2026-12-23,Chicago,230,Mexico,Fine Appearance,45.0,45.0,,,45.0,MARKET STEADY,
 2026-12-23,Chicago,250,Mexico,Fine Appearance,42.0,42.0,,,42.0,MARKET STEADY,
 2026-12-23,Chicago,250,Mexico,BASE,36.0,38.0,,,38.0,MARKET STEADY,Few Low as 34.00
+2026-12-28,Chicago,110,Mexico,BASE,48.0,50.0,,,50.0,,occasional higher and lower
+2026-12-28,Chicago,150,Mexico,BASE,48.0,50.0,,,50.0,,occasional higher and lower
+2026-12-28,Chicago,175,Mexico,BASE,48.0,50.0,,,50.0,,occasional higher and lower
+2026-12-28,Chicago,200,Mexico,BASE,48.0,50.0,,,50.0,,occasional higher and lower
+2026-12-28,Chicago,230,Mexico,BASE,48.0,50.0,,,50.0,,occasional higher and lower
+2026-12-28,Chicago,250,Mexico,BASE,38.0,40.0,,,40.0,,occasional higher
+2026-12-28,Chicago,250,Mexico,Fine Appearance,48.0,48.0,,,48.0,,
